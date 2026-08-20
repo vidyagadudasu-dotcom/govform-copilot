@@ -116,3 +116,16 @@ govform-copilot/
 ├── scripts/
 └── media/
 ```
+## 📸 Screenshots
+
+### Home Page
+
+![GovForm Copilot Home](screenshots/home.png)
+
+### Government Service Search
+
+![Government Service Search](screenshots/service-search.png)
+
+### AI Assistant
+
+![GovForm Copilot AI Assistant](screenshots/chatbot.png)
