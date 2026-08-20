@@ -1,0 +1,3 @@
+-- Demo data is seeded with:
+-- python manage.py seed_demo_data
+-- Verify every government detail against current official sources before production use.
